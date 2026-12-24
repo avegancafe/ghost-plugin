@@ -1,0 +1,12 @@
+{
+  "name": "ghost",
+  "version": "0.1.0",
+  "description": "Removes your own info from data brokers and people search sites. Finds the sites that list you with a dynamic workflow that double-checks each match, writes the removal requests, submits them only after you say yes, and keeps a tracker so a weekly recheck picks up where it left off.",
+  "author": {
+    "name": "avegancafe",
+    "url": "https://github.com/avegancafe"
+  },
+  "homepage": "https://github.com/avegancafe/ghost-plugin",
+  "license": "MIT",
+  "repository": "https://github.com/avegancafe/ghost-plugin"
+}
